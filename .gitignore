@@ -1,5 +1,7 @@
 __pycache__/
 *.py[cod]
+.venv/
+venv/
 .env
 output/
 *.mp4
